@@ -2,7 +2,7 @@ Once the assembly has been loaded by selecting “View” and then “View
 assembly”. If you also wish to view a comparison between the assembly
 and a reference ensure it has been created before viewing the assembly.
 
-![](images/media/image5.png)
+![](https://github.com/mjsull/Contiguity/blob/gh-pages/images/image5.png)
 
 **Contigs to view**
 
