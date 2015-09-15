@@ -1,4 +1,5 @@
 If you have used Contiguity in your study please cite:
+
 `
 Sullivan MJ, Ben Zakour NL, Forde BM, Stanton-Cook M, Beatson SA. (2015)
 Contiguity: Contig adjacency graph construction and visualisation.
