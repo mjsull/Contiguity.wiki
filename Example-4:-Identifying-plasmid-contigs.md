@@ -1,3 +1,5 @@
+#### Example workflow for finding plasmids in bacterial assembly (Illumina)
+
 1.  Create Contiguity-CAG using the command-line or GUI.
 
 2.  Load CAG by selecting “Load Assembly” from the “File” menu.
