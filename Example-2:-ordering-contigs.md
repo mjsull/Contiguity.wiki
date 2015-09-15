@@ -1,3 +1,5 @@
+#### Example workflow for ordering contigs and scaffolding regions of difference in a bacterial assembly (Illumina)
+
 1.  Create Contiguity-CAG using the command-line or GUI.
 
 2.  Load CAG by selecting “Load Assembly” from the “File” menu.
