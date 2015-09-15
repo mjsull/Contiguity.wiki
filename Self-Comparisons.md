@@ -4,7 +4,7 @@
 shown with blue ribbons, inverted repeats are shown with orange ribbons.
 Hits with a low identity are lighter than hits with a high identity.
 
-![](images/media/image11.png)
+![](https://github.com/mjsull/Contiguity/blob/gh-pages/images/image11.png)
 
 **Comparison file –** Alignment file in BLAST’s tab-delimited format
 
