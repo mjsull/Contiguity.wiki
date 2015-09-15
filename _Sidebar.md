@@ -22,5 +22,5 @@
  1. [Creating scaffolds from a CAG](https://github.com/mjsull/Contiguity/wiki/Creating-Scaffolds-from-a-CAG)
  2. [Creating scaffolds from a PacBio Assembly](https://github.com/mjsull/Contiguity/wiki/Creating-Scaffolds-from-a-PacBio-assembly)
 9. [Constructing a Contig adjacency graph](https://github.com/mjsull/Contiguity/wiki/Constructing-a-Contig-Adjacency-Graph)
- 1. [CAG creation GUI](https://github.com/mjsull/Contiguity/wiki/CAG-creation-(GUI))
- 2. [CAG creation command-line](https://github.com/mjsull/Contiguity/wiki/CAG-creation-(command-line))
+ 1. [CAG creation GUI](https://github.com/mjsull/Contiguity/wiki/CAG-creation-\(GUI\))
+ 2. [CAG creation command-line](https://github.com/mjsull/Contiguity/wiki/CAG-creation-\(command-line\))
