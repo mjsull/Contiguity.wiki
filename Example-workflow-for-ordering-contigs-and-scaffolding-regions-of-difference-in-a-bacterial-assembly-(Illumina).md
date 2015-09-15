@@ -29,3 +29,5 @@
 10. Choose “Select all” from the “Tools” menu.
 
 11. Choose “Write to FASTA” from the “Tools” menu.
+
+12. Proceed to annotation.
