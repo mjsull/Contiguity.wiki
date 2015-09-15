@@ -2,7 +2,7 @@
  1. [Requirements](https://github.com/mjsull/Contiguity/wiki/Requirements)
  2. [Installation](https://github.com/mjsull/Contiguity/wiki/Installation)
  3. [Citing Contiguity](https://github.com/mjsull/Contiguity/wiki/Citing-Contiguity)
-2. [Workflow](https://github.com/mjsull/Contiguity/wiki/Workflows)
+2. [Workflow and Examples](https://github.com/mjsull/Contiguity/wiki/Workflows)
  1. [Finishing a PacBio HGAP assembly](https://github.com/mjsull/Contiguity/wiki/Example-1:-Finishing-a-PacBio-HGAP-assembly)
  2. [Ordering contigs](https://github.com/mjsull/Contiguity/wiki/Example-2:-Ordering-contigs)
  3. [Finding passenger genes](https://github.com/mjsull/Contiguity/wiki/Example-3:-Finding-passenger-genes)
