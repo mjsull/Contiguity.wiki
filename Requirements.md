@@ -26,7 +26,7 @@ paired-end data. Available at
 
 **Khmer** – While not required, it is strongly recommended you use Khmer
 to generate the CAG file unless you have a large amount of memory
-(>=16GB) a smallish sequencing run (<6Mbp genome with < 200x
+(>=16GB) a smallish sequencing run (\<6Mbp genome with < 200x
 coverage) and a lot of time. Khmer comes packaged with the Linux and OSX versions of
 Contiguity and does not require installation. Khmer is Available at
 <https://github.com/ged-lab/khmer>. 
