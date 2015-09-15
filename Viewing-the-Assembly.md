@@ -20,11 +20,11 @@ its own row
 
 e.g.
 
+```
 node\_8\_length\_10123\_cov\_52.121
-
 node\_9\_length\_32191\_cov\_24.121
-
 node\_10\_length\_1021\_cov\_100.111
+```
 
 **View reference and BLAST hits –** When the graph is drawn on the
 canvas, also draw the reference and alignments
