@@ -20,7 +20,7 @@ Contiguity is an open source application, implemented using Python and
 the Tkinter GUI package that can run on any Unix, OSX and Windows
 operating system.
 
-![](images/media/image2.png)
+![](https://github.com/mjsull/Contiguity/blob/gh-pages/images/image2.png)
 
 **Comparison of an Illmuina assembly of E. coli to a virulence plasmid
 visualised with Contiguity.**
