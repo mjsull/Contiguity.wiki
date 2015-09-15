@@ -1,3 +1,5 @@
+#### Example workflow for finding passenger genes of a transposon with long terminal repeats (LTRs) in a bacterial genome (Illumina)
+
 1.  Create Contiguity-CAG using the command-line or GUI.
 
 2.  Load CAG by selecting “Load Assembly” from the “File” menu.
