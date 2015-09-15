@@ -1,4 +1,4 @@
-![](images/media/image1.png)
+![](https://github.com/mjsull/Contiguity/blob/gh-pages/images/image1.png)
 
 **Contiguity**
 
