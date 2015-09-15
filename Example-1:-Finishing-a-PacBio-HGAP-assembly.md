@@ -1,3 +1,5 @@
+#### Example workflow for finishing PacBio HGAP Assembly
+
 1.  Load a multiFASTA file of the assembly by selecting “Load Assembly”
     from the file menu
 
