@@ -1,0 +1,1 @@
+Contiguity is available as a packaged Python executable, please visit the [download page](http://mjsull.github.io/Contiguity/files.html), download and unzip the appropriate package and then run the Contiguity binary/executable from within the folder.
